@@ -1,0 +1,6 @@
+{
+  "name": "CodeArena",
+  "description": "Compete. Code. Conquer. An AI-powered competitive programming and coding competition platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
